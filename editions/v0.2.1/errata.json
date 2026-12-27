@@ -1,0 +1,32 @@
+{
+  "base_version": "0.2.0",
+  "version": "0.2.1",
+  "base_version_doi": "10.5281/zenodo.24405591",
+  "concept_doi": "10.5281/zenodo.24405567",
+  "base_archive_sha256": "6a1b0e24d0a3fc671ef81103fb733f2e6c573621aec6d6baa9d9906f5f94950e",
+  "editor": "Chu, Chen-Yu",
+  "scope": "This edition records targeted AI review of the cited images with earlier readings visible. The original review logs are historical. No human verification or accuracy assessment is claimed.",
+  "position_convention": "Zero-based Unicode code points in the indicated unit of the preceding edition. End excluded. Image regions give the approximate context in pixels from the upper left as [left, top, right, bottom].",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 1,
+      "unit": "f01-s-c33",
+      "start": 10,
+      "end": 11,
+      "before": "撞",
+      "after": "撻",
+      "decision": "採用",
+      "reason": "「遭」下字左從手，右部可辨土、羊及走之底，原刻作「撻」。同欄標點計入字位。",
+      "source_image_sha256": "9ed9f5d515258fe86973ac7b54a49f75dd8eadc3a3eaa846859f406c2d2582ac",
+      "source_image": "https://iiif.bodleian.ox.ac.uk/iiif/image/ac6a0368-ca47-480b-ba45-d773c1071d94/full/2800,/0/default.jpg",
+      "bbox_xyxy": [
+        492,
+        756,
+        713,
+        1672
+      ],
+      "base_frame_sha256": "9ed9f5d515258fe86973ac7b54a49f75dd8eadc3a3eaa846859f406c2d2582ac"
+    }
+  ]
+}
